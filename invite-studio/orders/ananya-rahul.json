@@ -1,0 +1,29 @@
+{
+  "template": "TraditionalWedding",
+  "details": {
+    "blessing": "|| ಶ್ರೀ ಗಣೇಶಾಯ ನಮಃ ||",
+    "blessingSubtitle": "With the blessings of Lord Ganesha",
+    "invitationLine": "Together with their families",
+    "brideName": "Ananya",
+    "brideParents": "D/o Smt. Lakshmi & Sri Ramesh Rao, Malleshwaram",
+    "groomName": "Rahul",
+    "groomParents": "S/o Smt. Kavitha & Sri Suresh Sharma, Basavanagudi",
+    "weddingDate": "Sunday, 14 February 2027",
+    "muhurthamLabel": "Muhurtham",
+    "muhurthamTime": "10:30 AM – 11:15 AM",
+    "venueName": "Sri Krishna Convention Hall",
+    "venueAddress": "11th Main, Jayanagar 4th Block",
+    "city": "Bengaluru",
+    "showReception": true,
+    "receptionDate": "Saturday, 13 February 2027",
+    "receptionTime": "7:00 PM onwards",
+    "receptionVenue": "Same venue · Dinner to follow",
+    "closingLine": "Your presence is our blessing",
+    "closingFamily": "With love, the Rao & Sharma families",
+    "photo": "photos/sample-couple.jpg",
+    "music": "music/traditional-demo.mp3",
+    "musicVolume": 0.6,
+    "mapsUrl": "https://maps.app.goo.gl/Jayanagar4thBlk?g_st=iw",
+    "showWatermark": true
+  }
+}

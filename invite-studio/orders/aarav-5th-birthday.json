@@ -1,0 +1,24 @@
+{
+  "template": "Birthday",
+  "details": {
+    "invitedLine": "You're invited!",
+    "subLine": "to a super fun birthday bash",
+    "name": "Aarav",
+    "age": 5,
+    "ageSuffix": "Birthday",
+    "date": "Sunday, 10 January 2027",
+    "time": "4:00 PM – 7:00 PM",
+    "venueName": "Funky Monkeys Play Center",
+    "venueAddress": "100 Feet Road, HAL 2nd Stage, Indiranagar",
+    "city": "Bengaluru",
+    "rsvpLabel": "RSVP",
+    "rsvpName": "Divya (Aarav's mom)",
+    "rsvpPhone": "+91 99001 23456",
+    "closingLine": "See you there!",
+    "photo": "photos/sample-kid.jpg",
+    "music": "music/birthday-demo.mp3",
+    "musicVolume": 0.5,
+    "mapsUrl": "https://maps.app.goo.gl/IndiranagarFunky",
+    "showWatermark": true
+  }
+}

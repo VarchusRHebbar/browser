@@ -1,0 +1,24 @@
+{
+  "template": "ModernWedding",
+  "details": {
+    "saveTheDate": "Save the Date",
+    "tagline": "We're getting married",
+    "partnerOne": "Meera",
+    "partnerTwo": "Arjun",
+    "weddingDate": "Saturday, 20 March 2027",
+    "weddingTime": "Sunset · 5:30 PM",
+    "venueName": "The Tamarind Tree",
+    "venueAddress": "Kanakapura Road, near Art of Living",
+    "city": "Bengaluru",
+    "rsvpLabel": "Kindly RSVP",
+    "rsvpName": "Priya Iyer (Meera's sister)",
+    "rsvpPhone": "+91 98450 12345",
+    "rsvpBy": "by 1 March 2027",
+    "closingLine": "Can't wait to celebrate with you",
+    "photo": "",
+    "music": "music/modern-demo.mp3",
+    "musicVolume": 0.5,
+    "mapsUrl": "https://maps.app.goo.gl/TamarindTreeBlr",
+    "showWatermark": true
+  }
+}
