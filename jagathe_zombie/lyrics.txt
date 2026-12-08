@@ -1,0 +1,39 @@
+# JAGATHE ZOMBiE — timed lyrics (start|end|text, seconds)
+# Auto-transcribed with Whisper. Lines ending in "?" in the NOTE column are guesses
+# at Kannada lyrics — correct the text and the video can be re-rendered.
+1.48|7.02|Wake up, wake up, wake up
+7.88|10.66|Novela, in the web, the truth is divine            # NOTE ?
+10.66|15.28|No brains, no souls, tell me who's the monster now
+15.28|18.72|We eat the living, we kill the feeling
+21.26|22.02|Demons running inside the shell
+22.02|25.40|Smile on your face, but your soul is bleeding
+25.40|28.78|Manushyare heege, monsters in the making           # NOTE ?
+28.78|31.08|Run, run away to hide
+31.08|34.28|Rampo taha sivuno makarnali alive                  # NOTE ?
+34.28|37.86|We look like humans but deep inside
+37.86|41.40|Jagathe zombie, we're dead inside
+42.14|45.14|I see the shadows dancing in the rain
+45.14|48.52|Nammolagina rakshasa kerala layara pain            # NOTE ?
+48.52|51.76|We lost our hearts somewhere along the way
+51.76|53.76|Naguvina hinde kattale                             # NOTE ?
+53.76|54.90|Fading every day
+54.90|58.36|We wear fake smiles while we're dying inside
+58.36|61.64|Satya vande mochit, do we run from the light?      # NOTE ?
+61.90|64.96|No blood on our hands, but we've lost our minds
+64.96|67.90|Manushyare heege mukhavaada, the hidden, the dead souls come alive   # NOTE ?
+68.74|70.70|The virus ain't coming from a grave underground
+70.70|72.28|Rampo taha sivuno makarnali alive                  # NOTE ?
+72.28|73.86|We kill our own souls just to fit in the crowd
+73.86|75.72|Novel zombies, I love it, say it out loud         # NOTE ?
+75.72|77.48|Can you hear them?
+78.82|80.80|Can you feel them?
+80.80|84.80|No one's coming to save us tonight
+85.34|88.62|Nammolage shuru aagide, the fight
+88.62|91.92|We eat the living, we kill the feeling
+91.92|95.10|Ellara olage oduttide demon                       # NOTE ?
+95.10|98.46|Smile on your face but your soul is bleeding
+98.46|101.84|Manushyare heege, monsters in the making          # NOTE ?
+101.84|104.10|Run, run away to hide
+104.10|107.28|Rampo taha sivuno makarnali alive                # NOTE ?
+107.28|110.28|We look like humans but deep inside
+110.92|114.74|Jagathe zombie, we're dead inside
